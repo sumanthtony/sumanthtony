@@ -1,77 +1,98 @@
-# Hi, I'm Sumanth Battagiri 👋
+# Hi there 👋, I'm Sumanth Battagiri
 
-## AWS & DevOps Engineer
+### AWS DevOps Engineer | Kubernetes Enthusiast | Cloud Infrastructure Automation
 
-DevOps Engineer with 3.5+ years of experience in AWS, Kubernetes, Terraform, Jenkins, GitHub Actions, Docker and GitOps.
+<img src="https://readme-typing-svg.herokuapp.com/?lines=AWS+DevOps+Engineer;Kubernetes+Administrator;Terraform+Practitioner;CI/CD+Automation+Engineer;Always+Learning+New+Technologies&center=true&width=500&height=50">
 
-* AWS Certified Cloud Practitioner
-* Azure Fundamentals Certified
-* 3.5+ Years of DevOps Experience
-* Passionate about Cloud Infrastructure Automation
+---
 
-## Tech Stack
+## 🚀 About Me
 
-### Cloud
+🔹 DevOps Engineer with 3.5+ years of experience in Cloud Infrastructure and CI/CD Automation
+
+🔹 Experienced in AWS, Kubernetes, Terraform, Jenkins, Docker, GitHub Actions and GitOps
+
+🔹 Delivered 60% faster deployments and reduced incident resolution time by 40%
+
+🔹 Passionate about Cloud Native Technologies and Infrastructure Automation
+
+🔹 Currently exploring Platform Engineering and AI Infrastructure
+
+---
+
+## 🛠️ Tech Stack
+
+### ☁️ Cloud Platforms
 
 AWS | Azure
 
-### DevOps
+### 🚀 DevOps Tools
 
-Jenkins | GitHub Actions | GitLab CI
+Jenkins | GitHub Actions | GitLab CI | ArgoCD
 
-### Containers
+### 📦 Containers & Orchestration
 
 Docker | Kubernetes | Helm
 
-### Infrastructure as Code
+### 🏗️ Infrastructure as Code
 
 Terraform | CloudFormation | Ansible
 
-### Monitoring
+### 📊 Monitoring
 
-Prometheus | Grafana | CloudWatch | ELK
+Prometheus | Grafana | ELK | CloudWatch | Datadog
 
-### Programming
+### 💻 Programming
 
-Python | Bash | YAML
+Python | Bash | YAML | Linux
 
-## Featured Projects
+---
+
+## 📌 Featured Projects
 
 ### AWS 3 Tier Application
 
-Production-ready AWS architecture using:
-
 * VPC
-* ALB
 * Auto Scaling
+* ALB
 * EC2
 * RDS
+* Terraform
 
 ### Blood Bank Management System
 
-Containerized microservices application deployed on EKS using:
-
+* EKS
 * Docker
 * Kubernetes
 * ArgoCD
-* Terraform
+* GitOps
 
-### GitOps Platform
+### Monitoring Stack
 
-Continuous deployment using:
+* Prometheus
+* Grafana
+* AlertManager
+* ELK
 
-* ArgoCD
-* Kubernetes
-* GitHub
+---
 
-## Certifications
+## 🏆 Certifications
 
-* AWS Cloud Practitioner
-* Azure Fundamentals
-* Palantir Developer
+✅ AWS Certified Cloud Practitioner
 
-## Connect With Me
+✅ Microsoft Azure Fundamentals
+
+✅ Certified Palantir Developer
+
+---
+
+
+## 🌐 Connect With Me
 
 LinkedIn: linkedin.com/in/sumanth-b-4aa4bb216
 
 Email: [sumanthbattagiri99@gmail.com](mailto:sumanthbattagiri99@gmail.com)
+
+---
+
+💡 "Automating Infrastructure, Simplifying Deployments, Scaling Reliability."
